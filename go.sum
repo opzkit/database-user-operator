@@ -1359,6 +1359,8 @@ github.com/scaleway/scaleway-sdk-go v1.42.0 h1:WkneqjqaHuXB4Pq94zDIKsxtVvivRdm2W
 github.com/scaleway/scaleway-sdk-go v1.42.0/go.mod h1:V7TfEMm3mctsBWYkWVNAW8R6f1KjFUtNgXdoD05onRg=
 github.com/scaleway/scaleway-sdk-go v1.43.0 h1:RymLazImjivEDy0FaV/mrXmnslq3L8o6p6QHn9NPqa0=
 github.com/scaleway/scaleway-sdk-go v1.43.0/go.mod h1:PRh164VDeWRct3IwY26cbDgCuUbBAJmtw4mgdDeAU1Q=
+github.com/scaleway/scaleway-sdk-go v1.44.0 h1:jAHsBoJNWZDijvjljBQzczZG0wRYxjyopeK0zoICOuA=
+github.com/scaleway/scaleway-sdk-go v1.44.0/go.mod h1:PRh164VDeWRct3IwY26cbDgCuUbBAJmtw4mgdDeAU1Q=
 github.com/sony/gobreaker v0.5.0 h1:dRCvqm0P490vZPmy7ppEk2qCnCieBooFJ+YoXGYB+yg=
 github.com/sony/gobreaker v0.5.0/go.mod h1:ZKptC7FHNvhBz7dN2LGjPVBz2sZJmc0/PkyDJOjmxWY=
 github.com/spf13/pflag v1.0.10 h1:4EBh2KAYBwaONj6b2Ye1GiHfwjqyROoF4RwYO+vPwFk=
