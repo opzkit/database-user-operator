@@ -114,7 +114,7 @@ jobs:
           bin/kustomize build config/default > database-user-operator.yaml
 
       - name: Upload release manifests
-        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3
+        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3
         with:
           files: database-user-operator.yaml
         env:
@@ -178,7 +178,7 @@ jobs:
           helm push database-user-operator-${CHART_VERSION}.tgz oci://ghcr.io/${{ github.repository_owner }}/charts
 
       - name: Upload chart to GitHub Release
-        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3
+        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3
         with:
           files: database-user-operator-${{ steps.version.outputs.version }}.tgz
         env:
