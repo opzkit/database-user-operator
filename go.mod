@@ -12,8 +12,8 @@ require (
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/infisical/go-sdk v0.9.2
 	github.com/lib/pq v1.12.3
-	github.com/onsi/ginkgo/v2 v2.41.0
-	github.com/onsi/gomega v1.47.6
+	github.com/onsi/ginkgo/v2 v2.41.1
+	github.com/onsi/gomega v1.47.7
 	github.com/prometheus/client_golang v1.25.0
 	github.com/scaleway/scaleway-sdk-go v1.44.0
 	k8s.io/api v0.37.4
